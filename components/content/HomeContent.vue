@@ -5,7 +5,7 @@
     <div class="max-w-screen-lg flex flex-col items-center gap-3">
       <UDivider class="lg:hidden" />
       <h2 class="text-xl sm:text-2xl text-center small-caps">
-        Servicing California since 2004
+        Serving California since 2004
       </h2>
       <UDivider icon="i-heroicons-building-library" />
       <div class="contents sm:text-lg text-justify">
